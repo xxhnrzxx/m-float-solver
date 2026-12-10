@@ -2,6 +2,13 @@
 
 安卓悬浮窗做题助手：屏幕上浮一个小 m，点一下自动截屏，AI 解析直接浮在当前界面，不用切屏。
 
+## 效果图
+
+| 答题浮层 | 设置页 | 历史记录 |
+| :---: | :---: | :---: |
+| <img src="https://github.com/user-attachments/assets/63ca2f65-07c7-4a09-b605-33a3dbb8c009" width="260" alt="答题浮层"> | <img src="https://github.com/user-attachments/assets/4956b5dd-bddc-4da5-846e-3d82f419aee3" width="260" alt="设置页"> | <img src="https://github.com/user-attachments/assets/25d30a8b-dc6c-43b5-910f-891ebf7cfab4" width="260" alt="历史记录"> |
+| 答案直接浮在题目上，大号角标一眼看清 | 权限、启动与三档外观都在这一页 | 每次的答案自动留档，可回看 |
+
 ## 功能
 
 - 悬浮在任意 App 之上，可拖动；长按关闭
@@ -62,7 +69,3 @@ src/com/trae/floatsolver/
   Tex.java            LaTeX → 纯文本
   Prefs.java          本地配置
 ```
-<img width="350" height="800" alt="9765d3d72d5d925032d197f33fce9acc" src="https://github.com/user-attachments/assets/4956b5dd-bddc-4da5-846e-3d82f419aee3" />
-<img width="400" height="800" alt="41031a8e6b75fcd0be38f8330e013c85" src="https://github.com/user-attachments/assets/63ca2f65-07c7-4a09-b605-33a3dbb8c009" />
-<img width="350" height="800" alt="71e145768ed43d073652b95fe1f197b0" src="https://github.com/user-attachments/assets/25d30a8b-dc6c-43b5-910f-891ebf7cfab4" />
-
