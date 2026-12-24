@@ -117,6 +117,8 @@ public class Prefs {
     public static void addHistory(Context c, String question, String answer) {
         if (answer == null || answer.trim().isEmpty()) return;
         String a = answer.trim();
+        // 旧版流式解析会把 JSON null 拼成字符串 "null" 堆在答案开头，存档前洗掉
+        a = a.replaceAll("^(null)+", "").trim();
         // 答案原文可能自带「答案：」，历史里会再拼一次前缀，先去掉
         if (a.startsWith("答案：") || a.startsWith("答案:")) a = a.substring(3).trim();
         if (a.isEmpty()) return;
