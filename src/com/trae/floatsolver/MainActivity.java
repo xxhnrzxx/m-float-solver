@@ -366,6 +366,8 @@ public class MainActivity extends Activity {
                     if (o == null) continue;
                     final String q = o.optString("q", "").trim();
                     String rawA = o.optString("a", "").trim();
+                    // 旧版本存下的记录开头可能堆着一串 "null"（流式解析 bug），显示时洗掉
+                    rawA = rawA.replaceAll("^(null)+", "").trim();
                     if (rawA.startsWith("答案：") || rawA.startsWith("答案:")) {
                         rawA = rawA.substring(3).trim();
                     }
