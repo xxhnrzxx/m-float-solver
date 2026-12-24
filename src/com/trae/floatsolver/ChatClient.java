@@ -181,7 +181,8 @@ public class ChatClient {
                             if (choices == null || choices.length() == 0) continue;
                             JSONObject delta = choices.getJSONObject(0).optJSONObject("delta");
                             if (delta == null) continue;
-                            String t = delta.optString("content", "");
+                            // Android 版 org.json 的坑：content 为 JSON null 时 optString 返回字符串 "null" 而非默认值，必须先用 isNull 挡住
+                            String t = delta.isNull("content") ? "" : delta.optString("content", "");
                             if (!t.isEmpty()) {
                                 final String piece = t;
                                 main.post(new Runnable() {
